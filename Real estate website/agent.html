@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FindHome - Agent</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Public Sans', sans-serif;
+}
+
+body{
+    background:#E5E8EB;
+    color:#111827;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 80px;
+    /* background:#fff; */
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.logo img{
+    width:26px;
+}
+
+.logo h2{
+    font-size:18px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#374151;
+    font-size:15px;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:#2563eb;
+    border-bottom:2px solid #2563eb;
+    padding-bottom:3px;
+}
+
+.view-btn{
+    background:#2563eb;
+    color:#fff;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.view-btn:hover{
+    background:#1e40af;
+}
+/* ================= CONTAINER ================= */
+.container{
+    padding:40px 90px;
+}
+
+h1{
+    font-size:26px;
+    margin-bottom:20px;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-bar{
+    background:#fff;
+    border:1px solid #ddd;
+    padding:12px 15px;
+    border-radius:8px;
+    /* max-width:900px; */
+    margin-bottom:30px;
+}
+
+.search-bar input{
+    width:90%;
+    border:none;
+    outline:none;
+    font-size:14px;
+}
+
+/* ================= FORM INPUTS ================= */
+.section-title{
+    font-weight:600;
+    margin-bottom:10px;
+    margin-top:20px;
+}
+
+.input-box{
+    background:#fff;
+    border:1px solid #ddd;
+    padding:12px;
+    border-radius:8px;
+    width:350px;
+    margin-bottom:15px;
+}
+
+select{
+    background:#fff;
+    border:1px solid #ddd;
+    padding:12px;
+    border-radius:8px;
+    width:350px;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+/* ================= FEATURED AGENTS ================= */
+.agents{
+    margin-top:30px;
+}
+
+.agent-list{
+    display:flex;
+    gap:50px;
+    margin-top:20px;
+    /* flex-wrap:wrap; */
+}
+
+.agent-card{
+    text-align:center;
+}
+
+.agent-card img{
+    width:144px;
+    height:144px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:10px;
+}
+
+.agent-card h4{
+    font-size:14px;
+    margin-bottom:5px;
+}
+
+.agent-card p{
+    font-size:12px;
+    color:#666;
+}
+
+/* ================= FOOTER ================= */
+/* ================= FOOTER ================= */
+.footer{
+    background:#024CF824;
+    padding:50px 20px;
+    text-align:center;
+    margin-top: 10px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:150px;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#374151;
+}
+
+.footer-social a{
+    margin:0 10px;
+    font-size:20px;
+    color:#374151;
+}
+
+.footer-copy{
+    margin-top:15px;
+    font-size:15px;
+    color:#6b7280;
+}
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* ========= TABLET (1024px and below) ========= */
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 15px 40px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .container {
+        padding: 30px 40px;
+    }
+
+    .agent-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .input-box,
+    select {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .footer-links {
+        gap: 60px;
+    }
+}
+
+
+/* ========= MOBILE (768px and below) ========= */
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .search-bar input {
+        width: 100%;
+    }
+
+    .agent-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .agent-card img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+
+/* ========= SMALL MOBILE (480px and below) ========= */
+@media (max-width: 480px) {
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .view-btn {
+        width: 100%;
+    }
+
+    .agent-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .section-title {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/69/69524.png">
+        <h2>FindHome</h2>
+    </div>
+
+    <div class="nav-links">
+        <a href="Main.html">Home</a>
+        <a href="properties.html" >Properties</a>
+        <a href="buy.html" >Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="agent.html" class="active">Agent</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="properties.html"><button class="view-btn">View Properties</button></a>
+    </div>
+</nav>
+
+
+<!-- CONTENT -->
+<div class="container">
+
+    <h1>Find an agent</h1>
+
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="City, neighborhood, address, agent name">
+    </div>
+
+    <div>
+        <div class="section-title">Find an agent by name</div>
+        <input type="text" class="input-box" placeholder="Agent name">
+    </div>
+
+    <div>
+        <div class="section-title">Browse agents by location</div>
+        <select>
+            <option>Select state</option>
+            <option>California</option>
+            <option>Texas</option>
+            <option>Florida</option>
+        </select>
+        <br>
+        <select>
+            <option>Select Country</option>
+            <option>USA</option>
+            <option>Canada</option>
+            <option>UK</option>
+        </select>
+    </div>
+
+    <!-- FEATURED AGENTS -->
+    <div class="agents">
+        <div class="section-title">Featured agents</div>
+
+        <div class="agent-list" id="agentList">
+
+            <div class="agent-card">
+                <img src="r1.png">
+                <h4>Ethan Carter</h4>
+                <p>10 years of experience</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="r2.png">
+                <h4>Sophia Bennett</h4>
+                <p>8 years of experience</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="r3.png">
+                <h4>Liam Harper</h4>
+                <p>12 years of experience</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="r4.png">
+                <h4>Olivia Hayes</h4>
+                <p>6 years of experience</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="r5.png">
+                <h4>Noah Foster</h4>
+                <p>9 years of experience</p>
+            </div>
+
+            <div class="agent-card">
+                <img src="r6.png">
+                <h4>Ava Morgan</h4>
+                <p>7 years of experience</p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+    </div>
+    <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p class="footer-copy">© 2026 FindHome. All rights reserved.</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+const searchInput = document.getElementById("searchInput");
+const agents = document.querySelectorAll(".agent-card");
+
+searchInput.addEventListener("keyup", function(){
+    let value = searchInput.value.toLowerCase();
+
+    agents.forEach(agent => {
+        let name = agent.innerText.toLowerCase();
+        if(name.includes(value)){
+            agent.style.display = "block";
+        } else {
+            agent.style.display = "none";
+        }
+    });
+});
+</script>
+
+</body>
+</html>

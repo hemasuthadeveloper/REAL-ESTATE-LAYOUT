@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FindHome</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background:#f3f4f6;
+    padding:40px 80px;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title{
+    font-size:34px;
+    font-weight:800;
+    margin-bottom:30px;
+    color:#111827;
+}
+
+/* ===== FEATURED PROPERTIES ===== */
+.properties-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:40px;
+    margin-bottom:60px;
+}
+
+.property-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.property-card h3{
+    margin-top:18px;
+    font-size:18px;
+    font-weight:600;
+    color:#111827;
+}
+
+.property-card p{
+    margin-top:6px;
+    font-size:15px;
+    color:#6b7280;
+}
+
+/* ===== BUY OR RENT ===== */
+.buy-rent-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:40px;
+}
+
+.buy-rent-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.buy-rent-card h3{
+    margin-top:16px;
+    font-size:20px;
+    font-weight:600;
+    color:#111827;
+}
+
+.buy-rent-card p{
+    margin-top:6px;
+    font-size:15px;
+    color:#6b7280;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== FEATURED PROPERTIES ===== -->
+<h2 class="section-title">Featured Properties</h2>
+
+<div class="properties-grid">
+
+    <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="">
+        <h3>Luxury Home in the Hills</h3>
+        <p>5 beds · 4 baths · 4,500 sq ft</p>
+    </div>
+
+    <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1600573472591-ee6c8e6956f1" alt="">
+        <h3>Cozy Apartment in the City</h3>
+        <p>2 beds · 2 baths · 1,200 sq ft</p>
+    </div>
+
+    <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" alt="">
+        <h3>Family House with a Garden</h3>
+        <p>4 beds · 3 baths · 2,800 sq ft</p>
+    </div>
+
+</div>
+
+<!-- ===== BUY OR RENT ===== -->
+<h2 class="section-title">Buy or Rent</h2>
+
+<div class="buy-rent-grid">
+
+    <div class="buy-rent-card">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d" alt="">
+        <h3>Buy</h3>
+        <p>Find your perfect home to buy</p>
+    </div>
+
+    <div class="buy-rent-card">
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6" alt="">
+        <h3>Rent</h3>
+        <p>Explore rental properties in your area</p>
+    </div>
+
+</div>
+
+</body>
+</html>
